@@ -4,6 +4,6 @@ Information on:
 
 Functionality
 
-Interpolation
+[Interpolation](https://github.com/victorca25/BasicSR/wiki/Interpolation)
 
 Splicing
