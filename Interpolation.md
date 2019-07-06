@@ -9,6 +9,6 @@ As has been mentioned before, an important advantage of using a pretrained model
 If anyone's interested, the PSNR for each scale after those 1k iterations was:
 * [1xESRGAN](https://mega.nz/#!D940CAKR!-BAx7tSj1CgeopGkaMW31VuPsC3hvNBL35TEVAj4LIo): 3.7473e+01
 * [2xESRGAN](https://mega.nz/#!vtgSWKQT!K7Asn2zKe4N70R2aV89KEMTKhH3aiyGAAiuQDJF09qs): 3.0915e+01
-* 4xESRGAN: 2.2552e+01 (reference)
+* [4xESRGAN](https://mega.nz/#!uhAVEaAA!qfwIQ44Ba3rXMAb2-M3aM3zFBCwzmyQ64IO_0O-csJE) 2.2552e+01 (for reference, same conditions as the other scales, 1k iterations)
 * [8xESRGAN](https://mega.nz/#!6kwQiCCS!v2uN8R44vVrlzmSqffGaCnzgogkPhhl67myJbuG45SA): 1.5312e+01
 * [16xESRGAN](https://mega.nz/#!btwEXAoI!nNxWI89OdQCEkcRoPEFwj6GoFN8uzZyZFaCn1wbhzKY): 1.1691e+01
