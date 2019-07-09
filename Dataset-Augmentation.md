@@ -5,6 +5,7 @@ The two most popular and effective data augmentation methods in training of deep
 While some options are typically used and have been proven to be useful, augmentation is typically performed by trial and error, and the types of augmentation performed are limited to the imagination, time, and experience of the user and according to the desired task for which the model is being designed. Often, the choice of augmentation strategy can be more important than the type of network architecture used. 
 
 Some more information about Data Augmentation can be found in Andrew Ng's excellent course on deep learning:
+
 [![Data Augmentation](http://img.youtube.com/vi/JI8saFjK84o/0.jpg)](http://www.youtube.com/watch?v=JI8saFjK84o "Data Augmentation")
 
 In this repository, a much larger set of options for dataset augmentation has been added, among which there are: 
