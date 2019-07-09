@@ -40,6 +40,7 @@ Blur ("lr_blur", "lr_blur_types"), uses standard OpenCV algorithms:
 - [Cutout](https://arxiv.org/pdf/1708.04552.pdf)
 - [Random erasing](https://arxiv.org/pdf/1708.04896.pdf)
 
+As a general recommendation, it is probably not the best choice to enable every possible augmentation at the same time, since some options may be pulling the network to opposite directions (ie, denoising will introduce blur that reduces high-frequency information, while blur will introduce sharpness/high frequency/noise that's in the opposite direction), so the result will not be the best at anything, but only average. If there's interest to know how a model will all options enabled performs, [this](https://mega.nz/#!KppRRarY!VUa9tzwCme4Tmc_faHCZzmS19niqg0TJv_xf1xRtVpA) model has been trained for 50k iterations in such manner.
 
 The data augmentation can easily be applied on the CPU along with any other steps during data loading (Dataloader). By implementing this operation on the CPU in parallel with the main GPU training task, the computation can be hidden. For this reason, everything is being done in the Dataloader stage, so it depends on the "n_workers" to do the transformations in CPU, so it doesn't affect training times (at least from my tests, it was barely noticeable if I used the augmentations or not)
 
