@@ -7,3 +7,4 @@
 [(pdf)](https://arxiv.org/pdf/1904.03377.pdf)
 
 * Dataset preparation [(repo)](https://github.com/open-mmlab/mmsr/blob/master/datasets/DATASETS.md)
+* Notes on creating a model [(post)](https://tuatini.me/creating-and-shipping-deep-learning-models-into-production/)
