@@ -1,5 +1,3 @@
-# IO speed
-
 During training, loading data from your storage device or decompressing the images may be the **bottlenecks** during training, especially if using datasets like DIV2K with 2K resolution images. Some alternatives to improve IO speed are:
 
 1. Put your training data in [**SSD (Solid-State Drive)**](https://en.wikipedia.org/wiki/Solid-state_drive), if your machine has one. Reading data from SSD is much faster than reading from [HDD (Hard Disk Drive)](https://en.wikipedia.org/wiki/Hard_disk_drive).
