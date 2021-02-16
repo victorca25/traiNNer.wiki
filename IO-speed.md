@@ -13,11 +13,17 @@ During training a `td` variable is show on the console and log files representin
 
 ## How to create the `lmdb` files
 1. Put the training images into a folder.
-2. Run the script [`codes/scripts/create_lmdb.py`](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/create_lmdb.py). It takes a required argument `images_path` which is the folder with the training images and an optional `lmdb_path` which is a directory ending in `.lmdb` which will be set up as the dataroot in the options training file. This process has to be repeated for each dataroot that will be used during training (for example, `dataroot_HR` and `dataroot_LR`)
+2. Run the script [`codes/scripts/create_lmdb.py`](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/create_lmdb.py). It takes a required argument `images_path` which is the folder with the training images and an optional `lmdb_path` which is a directory ending in `.lmdb` which will be set up as the dataroot in the options training file. This process has to be repeated for each dataroot that will be used during training (for example, `dataroot_HR` and `dataroot_LR`). The resulting directory will have the following file structure:
+```
+    dataset.lmdb
+    ├── data.mdb
+    ├── lock.mdb
+    ├── meta_info.txt
+```
 3. In the configuration files (`.yml` or `.json`) files, write the lmdb paths in the corresponding dataroots, for example:
 ```
-dataroot_HR: '../datasets/train/hr.lmdb'
-dataroot_LR: '../datasets/train/lr.lmdb'
+dataroot_HR: '../datasets/train/hr_dataset.lmdb'
+dataroot_LR: '../datasets/train/lr_dataset.lmdb'
 ```
 
 Note: it is currently required to set `n_workers: 0` in the dataloader options to use lmdb (at least on Windows), else there can be a PermissionError due to multiple processes accesing the image database.
