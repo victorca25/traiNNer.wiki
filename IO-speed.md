@@ -9,6 +9,8 @@ During training, loading data from your storage device or decompressing the imag
 
 These options can be combined (except 3 and 4, which are exclusive), each contributing to better IO performance. Also important to note is that when using on-the-fly augmentations, depending on the type of augmentation there can be some performance impact, but in some cases it's not noticeable.
 
+During training a `td` variable is show on the console and log files representing the dataloader time, which can help in debugging the IO behavior of the data.
+
 ## How to create the `lmdb` files
 1. Put the training images into a folder.
 2. Run the script [`codes/scripts/create_lmdb.py`](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/create_lmdb.py). It takes a required argument `images_path` which is the folder with the training images and an optional `lmdb_path` which is a directory ending in `.lmdb` which will be set up as the dataroot in the options training file. This process has to be repeated for each dataroot that will be used during training (for example, `dataroot_HR` and `dataroot_LR`)
