@@ -9,6 +9,15 @@ These options can be combined (except 3 and 4, which are exclusive), each contri
 
 During training a `td` variable is show on the console and log files representing the dataloader time, which can help in debugging the IO behavior of the data.
 
+A simple excercise to compare the options of using the same images as regular PNGs, decoded NPYs and LMDB can be made and looping through a dataset of each type for multiple loops and averaging the time (in seconds). Using a dataset of 50 paired images of dimensions 128x128 produce the following results on a HDD:
+
+| Metric | PNG | NPY | LMDB | - | NPY % PNG| LMDB % PNG|
+|--- |:---:|:---:|:---:|:---:|:---:|:---:|
+| Average | 0.171707s | 0.136925s | 0.127708s | - | 79.74369% | 74.37564% |
+| STD | 0.019705s | 0.014681s | 0.013691s | - | 8.550096% | 7.973582% |
+
+With NPY being about 20% faster than using the regular images and LMDB 25% faster. 
+
 ## How to create the `lmdb` files
 1. Put the training images into a folder.
 2. Run the script [`codes/scripts/create_lmdb.py`](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/create_lmdb.py). It takes a required argument `images_path` which is the folder with the training images and an optional `lmdb_path` which is a directory ending in `.lmdb` which will be set up as the dataroot in the options training file. This process has to be repeated for each dataroot that will be used during training (for example, `dataroot_HR` and `dataroot_LR`). The resulting directory will have the following file structure:
