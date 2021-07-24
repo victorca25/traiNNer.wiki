@@ -14,15 +14,15 @@ In order for two models to be compatible for interpolation, they have to belong 
 
 The original author of ESRGAN and DNI demonstrated this capability by interpolating the PSNR pretrained model (which is not perceptually good, but results in smooth images) with the ESRGAN resulting models that have more details but sometimes is excessive to control a balance in the resulting images, instead of interpolating the resulting images from both models, giving much better results. 
 
-The authors continued exploring the capabilities of linearly interpolating models of different architectures in their new paper "DNI" (CVPR19): Deep Network Interpolation for Continuous Imagery Effect Transition with very interesting results and examples. A script for interpolation can be found in the [net_interp.py](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/net_interp.py) file, but a new version with more options will be committed at a later time. This is an alternative to create new models without additional training and also to create pretrained models for easier fine tuning.
+The authors continued exploring the capabilities of linearly interpolating models of different architectures in their new paper "DNI" (CVPR19): Deep Network Interpolation for Continuous Imagery Effect Transition with very interesting results and examples. A script for interpolation can be found in the [net_interp.py](https://github.com/victorca25/traiNNer/blob/master/codes/scripts/net_interp.py) file, but a new version with more options will be committed at a later time. This is an alternative to create new models without additional training and also to create pretrained models for easier fine tuning.
 
 <p align="center">
    <img src="https://xinntao.github.io/projects/DNI_src/teaser.jpg" height="300">
 </p>
 
-Additionally, it is possible to combine more than two models with varying alpha coefficients in every case allowing to explore the parameter space with different models for fine-tuning. A simple way to average all models within a directory is using the script at [dir_interp.py](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/dir_interp.py).
+Additionally, it is possible to combine more than two models with varying alpha coefficients in every case allowing to explore the parameter space with different models for fine-tuning. A simple way to average all models within a directory is using the script at [dir_interp.py](https://github.com/victorca25/traiNNer/blob/master/codes/scripts/dir_interp.py).
 
-Lastly, random splicing of models' filters is being explored to introduce random mutations to models, using [net_splice.py](https://github.com/victorca25/BasicSR/blob/master/codes/scripts/net_splice.py).
+Lastly, random splicing of models' filters is being explored to introduce random mutations to models, using [net_splice.py](https://github.com/victorca25/traiNNer/blob/master/codes/scripts/net_splice.py).
 
 ### ESRGAN in different scales:
 
