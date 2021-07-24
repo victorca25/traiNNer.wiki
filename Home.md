@@ -1,11 +1,11 @@
-BasicSR wiki!
+traiNNer wiki!
 
 Information on:
 
 Functionality
 
-[Dataset Augmentation](https://github.com/victorca25/BasicSR/wiki/Dataset-Augmentation)
+[Dataset Augmentation](https://github.com/victorca25/traiNNer/wiki/Dataset-Augmentation)
 
-[Interpolation](https://github.com/victorca25/BasicSR/wiki/Interpolation)
+[Interpolation](https://github.com/victorca25/traiNNer/wiki/Interpolation)
 
 Splicing
