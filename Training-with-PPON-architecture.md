@@ -1,3 +1,5 @@
+Note: this document is outdated and needs to be modified to match the current PPON implementation. Refer to [PPON training](https://github.com/victorca25/traiNNer/blob/master/docs/howtotrain.md#single-image-super-resolution-ppon-models) for current information.
+
 # Tips:
 
 - The training strategy on the paper was:
