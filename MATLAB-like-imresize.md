@@ -1,4 +1,4 @@
-## implementation in [`codes/dataops/common`](https://github.com/victorca25/BasicSR/blob/master/codes/dataops/common.py)
+## implementation in [`codes/dataops/common`](https://github.com/victorca25/traiNNer/blob/master/codes/dataops/imresize.py)
 Comparison with `matlab imresize` (better use `im2double` first) for bicubic downsampling.
 
 test on a 1404*2040 (DIV2K, 0001.png) image.
